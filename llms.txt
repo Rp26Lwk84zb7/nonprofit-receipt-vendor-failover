@@ -1,0 +1,19 @@
+# nonprofit-receipt-vendor-failover
+
+> A typed Python donor receipt service with account-level model routing.
+
+## What this repository proves
+
+User outcome: A concrete donor receipt workflow where account routing handles vendor failover without client-side branches.
+Use case: nonprofit-receipts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url=BASE_URL`
+
+Infrai capabilities used: chat.completions, account.routing.set
+Runnable entry points: see README.md
+Verification sources: `tests/test_receipt_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
